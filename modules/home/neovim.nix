@@ -18,7 +18,12 @@
       smartindent = true;
     };
 
-    colorschemes.catppuccin.enable = true;
+    colorschemes.catppuccin = {
+      enable = true;
+      settings = {
+        transparent_background = true;
+      };
+    };
 
     plugins = {
       lualine.enable = true;   # Bottom status bar
