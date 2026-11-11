@@ -10,6 +10,7 @@
     defaultEditor = true;
     viAlias = true;
     vimAlias = true;
+    globals.mapleader = " ";
 
     opts = {
       number = true;         # Show line numbers
@@ -28,6 +29,9 @@
     plugins = {
       lualine.enable = true;   # Bottom status bar
       telescope.enable = true; # Fuzzy finder
+      markdown-preview = {
+        enable = true;
+      };
 
       treesitter = {
         enable = true;
@@ -65,6 +69,13 @@
         };
       };
     };
+    keymaps = [
+      {
+        mode = "n"; # Normal mode
+        key = "<leader>m"; # Space + m
+        action = "<cmd>MarkdownPreviewToggle<CR>";
+      }
+    ];
   };
 
   home.packages = with pkgs; [
