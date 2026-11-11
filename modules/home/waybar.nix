@@ -113,7 +113,8 @@ in
             "default" = [ "󰕿" "󰖀" "󰕾" ];
           };
           "scroll-step" = 5;
-          # wpctl is the native NixOS pipewire audio controller
+          "max-volume" = 153;
+	  # wpctl is the native NixOS pipewire audio controller
           "on-click" = "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle";
           "on-click-right" = "pavucontrol";
         };

@@ -3,6 +3,6 @@
   users.users.${username} = {
     isNormalUser = true;
     description = "Leonardo";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "libvirtd" ];
   };
 }

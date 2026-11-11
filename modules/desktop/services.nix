@@ -15,6 +15,9 @@
   services.gnome.sushi.enable = true; # press Space in Files to preview a file
   programs.dconf.enable = true; # GTK app settings (dark theme, ...)
 
+  virtualisation.libvirtd.enable = true;
+  programs.virt-manager.enable = true;
+
   # Default font of GTK apps
   fonts.packages = [ pkgs.adwaita-fonts ];
 }

@@ -2,8 +2,12 @@
 {
   # Everyday graphical apps
   environment.systemPackages = with pkgs; [
+ 
+    qemu
+
     # Internet & chat
     brave
+    thunderbird
     discord
     mattermost-desktop
     qbittorrent
