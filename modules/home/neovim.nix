@@ -1,32 +1,79 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
-  programs.neovim = {
+  imports = [
+    inputs.nixvim.homeModules.nixvim
+  ];
+
+  programs.nixvim = {
     enable = true;
     defaultEditor = true;
     viAlias = true;
     vimAlias = true;
-    withPython3 = false; # Kept false to prevent system evaluation warnings
-    withRuby = false;
-    withNodeJs = true;   # Enabled for modern javascript/typescript plugins
+
+    opts = {
+      number = true;         # Show line numbers
+      relativenumber = true; # Show relative line numbers
+      shiftwidth = 2;        # Tab width
+      smartindent = true;
+    };
+
+    colorschemes.catppuccin.enable = true;
+
+    plugins = {
+      lualine.enable = true;   # Bottom status bar
+      telescope.enable = true; # Fuzzy finder
+
+      treesitter = {
+        enable = true;
+        settings.highlight.enable = true;
+      };
+
+      lsp = {
+        enable = true;
+        servers = {
+          pyright.enable = true;       # Python
+          jdtls.enable = true;         # Java
+          clangd.enable = true;        # C/C++
+	  rust_analyzer = {
+	    enable = true;
+	    installCargo = true;
+	    installRustc = true;
+	  };
+          nil_ls.enable = true;        # Nix (since you already have nil installed)
+        };
+      };
+
+      cmp = {
+        enable = true;
+        settings = {
+          autoEnableSources = true;
+          sources = [
+            { name = "nvim_lsp"; } # Show suggestions from the LSPs above
+            { name = "buffer"; }   # Show suggestions from text in the current file
+          ];
+          mapping = {
+            "<CR>" = "cmp.mapping.confirm({ select = true })"; # Enter confirms selection
+            "<Tab>" = "cmp.mapping.select_next_item()";        # Tab goes down
+            "<S-Tab>" = "cmp.mapping.select_prev_item()";      # Shift+Tab goes up
+          };
+        };
+      };
+    };
   };
 
   home.packages = with pkgs; [
     gcc       # Required for TreeSitter compiler extensions
     neovide   # A beautiful graphical user interface for Neovim
 
-    # Nix Development Tools
-    nil       # Language Server (Provides auto-complete for nix files)
-    statix    # Code Lints and syntax suggestions
-    deadnix   # Code cleaner (Finds and flags unused code blocks)
+    nil       # Language Server
+    statix    # Code Lints
+    deadnix   # Code cleaner
     alejandra # Strict code formatter
 
-    # Language dependencies
     luarocks
     typescript
 
-    # System Utilities
-    gdu       # Disk usage analyzer
-    # ripgrep (needed by Neovim telescope) is installed in modules/desktop/dev.nix
+    gdu
   ];
 }

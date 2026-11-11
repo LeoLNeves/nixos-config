@@ -3,14 +3,20 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+    
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
+    
     personal_website.url = "github:LeoLNeves/personal_website";
     personal_website.flake = false;
+    
     caddyr_theme.url = "github:LeoLNeves/drive-caddy";
     caddyr_theme.flake = false;
+
+    nixvim.url = "github:nix-community/nixvim";
   };
 
   outputs = 
