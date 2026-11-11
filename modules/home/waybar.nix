@@ -50,9 +50,9 @@ in
         exclusive = true;
 
         # Floating bar, lined up with the window gaps
-        margin-top = 8;
-        margin-left = 10;
-        margin-right = 10;
+        margin-top = 0;
+        margin-left = 0;
+        margin-right = 0;
 
         modules-left = [
           "hyprland/workspaces"
@@ -178,18 +178,17 @@ in
         font-size: 13px;
       }
 
-      /* The bar itself is invisible: only the three groups have a background */
-      window#waybar {
-        background: transparent;
-        color: ${white};
+      /* The bar is now a solid color across the entire screen */
+	window#waybar {
+	background: ${bg};
+	color: ${white};
       }
 
       .modules-left,
       .modules-center,
       .modules-right {
-        background-color: ${bg};
-        border-radius: 12px;
-        padding: 0 6px;
+	background: transparent;
+	padding: 0 6px;
       }
 
       /* --- Workspaces --- */

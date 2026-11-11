@@ -28,9 +28,9 @@ end)
 hl.config({
     general = {
         border_size     = 0,
-        gaps_in         = 5,
-        gaps_out        = 10,
-        gaps_workspaces = -10,
+        gaps_in         = 0,
+        gaps_out        = 0,
+        gaps_workspaces = 0,
         layout          = "master",
         resize_on_border = true,
 
@@ -41,7 +41,7 @@ hl.config({
     },
 
     decoration = {
-        rounding           = 8,
+        rounding           = 0,
         active_opacity     = 1.0,
         inactive_opacity   = 1.0,
         fullscreen_opacity = 1.0,

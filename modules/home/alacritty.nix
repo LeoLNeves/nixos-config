@@ -14,7 +14,7 @@
       window = {
         padding = { x = 15; y = 15; };
         decorations = "none";
-        opacity = 0;
+        opacity = 0.7;
         dynamic_title = true;
       };
       selection.save_to_clipboard = false;
