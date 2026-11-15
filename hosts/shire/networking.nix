@@ -6,4 +6,10 @@
   # Always use Cloudflare DNS instead of the one each network offers
   networking.networkmanager.dns = "none";
   networking.nameservers = [ "1.1.1.1" "1.0.0.1" ];
+
+  networking.firewall = {
+  enable = true;
+  allowedUDPPorts = [ 41641 ];
+  trustedInterfaces = [ "tailscale0" ];
+  };
 }

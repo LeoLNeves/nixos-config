@@ -9,7 +9,7 @@
         bold.family = "JetBrainsMono Nerd Font";
         italic.family = "JetBrainsMono Nerd Font";
         bold_italic.family = "JetBrainsMono Nerd Font";
-        size = 12;
+        size = 14;
       };
       window = {
         padding = { x = 15; y = 15; };
