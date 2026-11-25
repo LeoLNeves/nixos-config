@@ -79,8 +79,8 @@ hl.config({
 hl.curve("zoom", { type = "bezier", points = { { 0.05, 0.7 }, { 0.1, 1.0 } } })
 
 hl.animation({ leaf = "windows",     enabled = true, speed = 1, bezier = "zoom", style = "slide" })
-hl.animation({ leaf = "windowsIn",   enabled = true, speed = 1, bezier = "zoom", style = "slide" })
-hl.animation({ leaf = "windowsOut",  enabled = true, speed = 1, bezier = "zoom", style = "slide" })
+hl.animation({ leaf = "windowsIn",   enabled = false, speed = 1, bezier = "zoom", style = "slide" })
+hl.animation({ leaf = "windowsOut",  enabled = false, speed = 1, bezier = "zoom", style = "slide" })
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 1, bezier = "zoom", style = "slide" })
 hl.animation({ leaf = "fade",        enabled = true, speed = 2, bezier = "zoom" })
 hl.animation({ leaf = "workspaces",  enabled = true, speed = 1, bezier = "zoom", style = "slide" })
@@ -188,3 +188,4 @@ hl.window_rule({
     size   = { 900, 600 },
     center = true,
 })
+

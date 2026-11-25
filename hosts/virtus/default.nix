@@ -7,6 +7,7 @@
     ./printer.nix
     ../../modules/common
     ../../modules/desktop
+    ../../modules/server
   ];
 
   # Bootloader
