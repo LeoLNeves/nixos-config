@@ -4,9 +4,7 @@
   imports = [
     ./hardware.nix
     ./sleep.nix
-    ./printer.nix
     ../../modules/common
-    ../../modules/desktop
     ../../modules/server
   ];
 
