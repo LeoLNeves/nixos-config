@@ -4,6 +4,7 @@
   imports = [
     ./hardware.nix
     ./sleep.nix
+    ./vpn.nix
     ../../modules/common
     ../../modules/server
   ];

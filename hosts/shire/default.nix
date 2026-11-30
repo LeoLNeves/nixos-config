@@ -4,7 +4,8 @@
   imports = [
     ./hardware.nix
     ./networking.nix
-    ./vpn.nix
+    ./ist-vpn.nix
+    ./virtus-vpn.nix
     ../../modules/common
     ../../modules/desktop
   ];
