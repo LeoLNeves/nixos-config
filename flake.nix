@@ -17,6 +17,9 @@
     caddyr_theme.flake = false;
 
     nixvim.url = "github:nix-community/nixvim";
+
+    cheguei-primeiro.url = "git+ssh://git@github.com/LeoLNeves/cheguei-primeiro";
+    cheguei-primeiro.flake = false;
   };
 
   outputs = 

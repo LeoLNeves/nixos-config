@@ -2,6 +2,6 @@
 {
     imports = [
         ./caddy.nix
-	./vms.nix
+	./trains.nix
     ];
 }

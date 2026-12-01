@@ -5,7 +5,7 @@
 # Its public key (the devices need it) is shown with:  sudo wg show wg0 public-key
 { ... }:
 let
-  port = 51820;
+  port = 31820;
 in
 {
   # The only thing opened to the internet for the tunnel (UDP)
@@ -22,6 +22,11 @@ in
         # shire (laptop), from ~/wireguard-keys/virtus-vpn.pub on shire
         publicKey = "oapRXyILqC62S3Qp4GSXroFbEo0rjfCYTp98Lv5Bhyo=";
         allowedIPs = [ "10.100.0.2/32" ];
+      }
+      {
+	# phone
+	publicKey = "6IVQHTD5W8xyMWUe7eXPPNh1yDQneCiSXI8ue/p4PAQ=";
+	allowedIPs = [ "10.100.0.3/32" ];
       }
     ];
   };

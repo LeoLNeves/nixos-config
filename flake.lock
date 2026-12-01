@@ -16,6 +16,22 @@
         "type": "github"
       }
     },
+    "cheguei-primeiro": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796084239,
+        "narHash": "sha256-woJXrgr3nF4g+Re9zO0hd9cX/7+69zEKqzRCL1GAKLc=",
+        "ref": "refs/heads/main",
+        "rev": "64b50b47df9dff0582bdf620d99c1bdcffa7a390",
+        "revCount": 8,
+        "type": "git",
+        "url": "ssh://git@github.com/LeoLNeves/cheguei-primeiro"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/LeoLNeves/cheguei-primeiro"
+      }
+    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -148,6 +164,7 @@
     "root": {
       "inputs": {
         "caddyr_theme": "caddyr_theme",
+        "cheguei-primeiro": "cheguei-primeiro",
         "disko": "disko",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
