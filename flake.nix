@@ -20,6 +20,9 @@
 
     cheguei-primeiro.url = "git+ssh://git@github.com/LeoLNeves/cheguei-primeiro";
     cheguei-primeiro.flake = false;
+
+    crimebytelab.url = "git+file:///home/leo/SIRS/SIRS-27_A03?dir=crimebytelab";
+    crimebytelab.inputs.microvm.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = 
@@ -63,6 +66,7 @@
         inherit system;
         modules = [
           ./hosts/virtus
+	  inputs.crimebytelab.nixosModules.host
         ];
         specialArgs = {
           host = "virtus";
