@@ -19,11 +19,11 @@
     "cheguei-primeiro": {
       "flake": false,
       "locked": {
-        "lastModified": 1796084239,
-        "narHash": "sha256-woJXrgr3nF4g+Re9zO0hd9cX/7+69zEKqzRCL1GAKLc=",
+        "lastModified": 1796739854,
+        "narHash": "sha256-Qwv46ke/iqcknpxIQaui7BcpnGJwopDDmPRe+kkWnrM=",
         "ref": "refs/heads/main",
-        "rev": "64b50b47df9dff0582bdf620d99c1bdcffa7a390",
-        "revCount": 8,
+        "rev": "e8de6cf2235c84ca7e2162a4334270f2b755cc40",
+        "revCount": 9,
         "type": "git",
         "url": "ssh://git@github.com/LeoLNeves/cheguei-primeiro"
       },
@@ -37,17 +37,19 @@
         "microvm": "microvm"
       },
       "locked": {
-        "lastModified": 1796313564,
-        "narHash": "sha256-mJGBUmbgyqwwT1bMYxXOci0IQHTYiwyZFE/aCTP0nwQ=",
+        "dir": "crimebytelab",
+        "lastModified": 1796738757,
+        "narHash": "sha256-Wb/lCx30mX/Q5YSlqJnXZmATlwOuikNGBVYK6obPsjw=",
         "ref": "refs/heads/main",
-        "rev": "d951006705f29e5dcc47a21c0aa6cbc7ca33857e",
-        "revCount": 2,
+        "rev": "349b69a73df1b38cfecebef751280f1e65faf33a",
+        "revCount": 17,
         "type": "git",
-        "url": "file:///home/leo/crimebytelab"
+        "url": "file:///home/leo/SIRS/SIRS-27_A03"
       },
       "original": {
+        "dir": "crimebytelab",
         "type": "git",
-        "url": "file:///home/leo/crimebytelab"
+        "url": "file:///home/leo/SIRS/SIRS-27_A03"
       }
     },
     "disko": {
