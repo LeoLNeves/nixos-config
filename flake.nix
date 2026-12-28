@@ -23,6 +23,8 @@
 
     crimebytelab.url = "git+file:///home/leo/SIRS/SIRS-27_A03?dir=crimebytelab";
     crimebytelab.inputs.microvm.inputs.nixpkgs.follows = "nixpkgs";
+
+    nixos-raspberrypi.url = "github:nvmd/nixos-raspberrypi/main";
   };
 
   outputs = 
@@ -48,6 +50,14 @@
           host = "shire";
           inherit self inputs username domain;
         };
+      };
+
+      rivendell = lib.nixosSystem {
+	modules = [ ./hosts/rivendell ];
+	specialArgs = {
+	  host = "rivendell";
+	  inherit self inputs username domain;
+	};
       };
 
       isengard = lib.nixosSystem {

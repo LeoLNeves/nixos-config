@@ -16,6 +16,7 @@
   # Fixed address on Técnico's network (no NetworkManager here)
   networking.networkmanager.enable = false;
   networking = {
+    useDHCP = false;
     interfaces.enp2s0 = {
       ipv4.addresses = [{
         address = "193.136.164.203";

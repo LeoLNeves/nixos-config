@@ -16,7 +16,7 @@
     maven
     rustc
     cargo
-    (python3.withPackages (ps: with ps; [ numpy pillow matplotlib openpyxl ]))
+    (python3.withPackages (ps: with ps; [ numpy pillow matplotlib cryptography esprima]))
 
     # Git
     git
@@ -24,6 +24,7 @@
 
     # Command-line tools
     rclone
+    nmap
     wget
     jq
     ripgrep

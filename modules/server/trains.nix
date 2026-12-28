@@ -10,7 +10,7 @@
 # New app version:  nix flake update cheguei-primeiro, then rebuild virtus.
 { pkgs, lib, inputs, ... }:
 let
-  hostName = "trains.pt"; # TODO: the name you'll type (points at 10.100.0.1)
+  hostName = "virtus.vpn"; # TODO: the name you'll type (points at 10.100.0.1)
   tunnelIp = "10.100.0.1";        # virtus inside wg0
   port = 3100;                    # internal only
   nodejs = pkgs.nodejs_24;        # the app needs Node 24 (node:sqlite)

@@ -11,6 +11,8 @@ in
   # The only thing opened to the internet for the tunnel (UDP)
   networking.firewall.allowedUDPPorts = [ port ];
 
+  boot.kernel.sysctl."net.ipv4.ip_forward" = 1; # to create a mesh between phone, virtus, shire and rivendell
+
   networking.wireguard.interfaces.wg0 = {
     ips = [ "10.100.0.1/24" ];
     listenPort = port;
@@ -27,6 +29,11 @@ in
 	# phone
 	publicKey = "6IVQHTD5W8xyMWUe7eXPPNh1yDQneCiSXI8ue/p4PAQ=";
 	allowedIPs = [ "10.100.0.3/32" ];
+      }
+      {
+	# rivendell (home)
+	publicKey = "Pqy+jWaG+zMYSwb2D5qrDqm76zXRNMmFyTdhFSAl3GI=";
+	allowedIPs = [ "10.100.0.4/32"];
       }
     ];
   };

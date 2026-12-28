@@ -18,8 +18,6 @@
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
 
-  services.tailscale.enable = true;
-
   # Default font of GTK apps
   fonts.packages = [ pkgs.adwaita-fonts ];
 }
